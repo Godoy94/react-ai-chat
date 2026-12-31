@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Godoy94/react-ai-chat/actions/workflows/ci.yml/badge.svg)](https://github.com/Godoy94/react-ai-chat/actions/workflows/ci.yml)
 
-Chat com IA no estilo ChatGPT feito com **React 18 + TypeScript + Vite**. As respostas chegam em **streaming**, são renderizadas como **Markdown** com **realce de código** e botão de copiar. Funciona sem nenhuma chave, usando um provedor *mock*, e pode ser conectado a qualquer API **compatível com OpenAI** (OpenAI, OpenRouter, Ollama, LM Studio…).
+Chat com IA no estilo ChatGPT feito com **React 19 + TypeScript + Vite**. As respostas chegam em **streaming**, são renderizadas como **Markdown** com **realce de código** e botão de copiar. Funciona sem nenhuma chave, usando um provedor *mock*, e pode ser conectado a qualquer API **compatível com OpenAI** (OpenAI, OpenRouter, Ollama, LM Studio…).
 
 ![Screenshot do chat](docs/screenshot.png)
 
@@ -22,7 +22,7 @@ Chat com IA no estilo ChatGPT feito com **React 18 + TypeScript + Vite**. As res
 
 ## 🧰 Stack
 
-React 18 · TypeScript · Vite · react-markdown + remark-gfm · rehype-highlight (highlight.js) · Vitest · Testing Library · ESLint · GitHub Actions
+React 19 · TypeScript · Vite · react-markdown + remark-gfm · rehype-highlight (highlight.js) · Vitest · Testing Library · ESLint · GitHub Actions
 
 ## 🔌 Usando um provedor real
 
